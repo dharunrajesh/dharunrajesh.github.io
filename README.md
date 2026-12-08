@@ -1,4 +1,4 @@
-# Dharun Rajesh M | Engineering Portfolio
+# Dharun Rajesh M | Portfolio
 
 **[Open the live portfolio](https://dharunrajesh.github.io/)**
 
